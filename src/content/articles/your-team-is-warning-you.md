@@ -7,7 +7,7 @@ ogImageAlt: "Dark title card reading 'Your Team Is Warning You', an essay on lea
 tags: ["leadership", "personal-essay"]
 category: "leadership"
 related: ["nobody-asked-what-the-saved-time-was-for", "accountability-without-authority", "who-benefits-from-the-ai-slowdown"]
-draft: true
+draft: false
 ---
 
 *"We're doing this for the right reasons."*
