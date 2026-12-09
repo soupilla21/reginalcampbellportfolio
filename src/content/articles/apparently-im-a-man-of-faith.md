@@ -170,3 +170,11 @@ I'll also keep telling people I'm outstanding. On some days, it will be an accur
 Until then, if you see me in the hallway and ask how I'm doing, you already know my first answer.
 
 OUTSTANDING.
+
+---
+
+**About the author**
+
+Reginal Campbell writes about enterprise technology, AI governance, leadership, and the systems organizations build to make consequential decisions.
+
+[Read more articles](/articles) · [Connect with Reginal on LinkedIn](https://www.linkedin.com/in/reginal-campbell-pmp-1551845/)

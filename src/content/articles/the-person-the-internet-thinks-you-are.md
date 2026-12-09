@@ -132,3 +132,11 @@ Come to think of it, I've worked with worse.
 He stays on the team, under new management.
 
 He is still not authorized to update my résumé.
+
+---
+
+**About the author**
+
+Reginal Campbell writes about enterprise technology, AI governance, leadership, and the systems organizations build to make consequential decisions.
+
+[Read more articles](/articles) · [Connect with Reginal on LinkedIn](https://www.linkedin.com/in/reginal-campbell-pmp-1551845/)
