@@ -6,6 +6,7 @@ ogImage: "/assets/articles/the-person-the-internet-thinks-you-are-card.jpg"
 ogImageAlt: "Dark title card reading 'The Person the Internet Thinks You Are', a personal essay on digital identity"
 tags: ["ai-governance", "personal-essay"]
 category: "life-society"
+related: ["case-for-nicknames", "the-weight-of-the-microphone", "job-requirement-after-the-interview"]
 draft: false
 ---
 
@@ -16,6 +17,18 @@ According to one AI assistant, I work for HawkGlides. I started HawkGlides with 
 The same assistant gave me an M.A. in technology. My master's is in Management Information Systems. Close enough to sound right. Wrong enough to matter.
 
 Meet Digital Reggie, my digital twin. He goes by Reginal Campbell in the records and Reggie at work. He has never heard of Soup, which is what the people who actually know me call me. He has never met them either.
+
+He has, however, met a lot of people I'm trying to meet.
+
+## He gets to the interview first
+
+I spend a lot of time on both sides of the hiring table. When I'm the candidate, the recruiter, the hiring manager, and the panel all have the same tools I do. Some of them search my name before the call. Some of them ask an AI assistant to brief them.
+
+So much of a hiring decision happens [before the candidate knows they're being evaluated](/articles/job-requirement-after-the-interview). I hadn't considered this part. Someone may be in the room before me, wearing my name.
+
+A panel that thinks I'm still working at a college startup might approach the conversation very differently from one that knows what I've spent the last fifteen years doing. I could spend the first ten minutes of an interview correcting his conclusions and never know that's what I was doing. I would never hear the questions they decided not to ask.
+
+That's when this stopped being a funny story about a chatbot.
 
 ## Where he gets his information
 
@@ -53,15 +66,35 @@ Asking AI about yourself has one advantage: for once, you're the subject matter 
 
 But an AI-generated biography is persuasive. It arrives in polished sentences and organized sections, with nothing to show where the facts ran out.
 
-The assistant didn't know enough about me to write an accurate biography. That didn't stop it from writing a complete one. Somewhere between retrieving information and composing an answer, the uncertainty disappeared.
+Plenty of leaders [speak with the confidence of fact when all they have is a guess](/articles/the-weight-of-the-microphone). Digital Reggie does the same thing at machine scale, and he has no idea he's doing it. The assistant didn't know enough about me to write an accurate biography. That didn't stop it from writing a complete one. Somewhere between retrieving information and composing an answer, the uncertainty disappeared.
 
 The most impressive thing about the biography wasn't what it knew. It was how well it concealed what it didn't.
 
-## The colleague who gets there first
+## The manager is also the problem
 
-The humor wears off when you think about who else is meeting this guy.
+I can't edit every database, search result, or AI answer that mentions me. I'm responsible for my digital identity without having full authority over it. As a program manager, I recognize that arrangement immediately. It's the point in a project where I open the risk register.
 
-A hiring manager researching a candidate. A prospective client vetting a consultant. A new contact preparing for a first meeting. Any of them may meet Digital Reggie before they meet me. I could spend the first ten minutes of a conversation correcting his conclusions and never know that's what I was doing.
+So I did, and the first entry was uncomfortable. For most of my career, I expected the internet to represent me accurately while giving it very little current information to work with. That's an interesting approach to data governance for someone who gets paid to know better.
+
+I started with the people-search sites, using an open-source tool called f\*ck_data_brokers. Its developer and I apparently share a position on the industry. I've put an AI agent to work preparing removal requests and tracking responses. There's a certain satisfaction in using automation to clean up a mess that automation helped create.
+
+Some brokers respond. Others don't. Apparently an industry that can remember where I lived years ago has considerable difficulty finding my email.
+
+Then I built reginalcampbell.com as a professional record I maintain myself. It took more than one version to get right. Then I built an AI assistant that answers questions from that record. Early on, I asked it how many years I served in the Army and where I was stationed.
+
+It got both wrong.
+
+My military career. My data. My website. My AI assistant.
+
+I was running out of people to blame.
+
+I hadn't built an AI that couldn't be wrong. I'd built one whose mistakes I could investigate and correct.
+
+And a record you stop maintaining is just a newer stale record.
+
+None of this guarantees that another AI assistant won't send me back to HawkGlides tomorrow. But anyone interested in getting the story right now has somewhere to look.
+
+If you want to run the same review on yourself, it takes an afternoon. Search your name in a private browser window. Ask a few AI assistants what they know about you, and don't feed them your biography first. File removal requests with the people-search sites. Keep one profile you control current, and make the others agree with it. Then check back every few months, because the listings come back.
 
 ## Documented, not known
 
@@ -71,59 +104,13 @@ The people who call me Soup could tell you things that have never appeared in a 
 
 They know which stories I've told too many times and when I'm irritated but pretending not to be.
 
+Digital Reggie has my records. He doesn't have my names. Two-Two belongs to my aunties. Bucky belongs to the kids I went to elementary school with on the North Side. Soup belongs to the people who were there for all of it.
+
+He may eventually learn those names from reading this article. He still won't know what it means to be called by them.
+
 There is a difference between having someone's information and knowing someone.
 
-## Implementing management's recommendation
-
-I can't edit every database, search result, or AI answer that mentions me. I'm responsible for my digital identity without having full authority over it. As a program manager, I recognize that arrangement immediately. It's the point in a project where I open the risk register.
-
-So I did.
-
-### Cutting off the bad sources
-
-I started with the people-search sites, using an open-source tool called f\*ck_data_brokers. Its developer and I apparently share a position on the industry.
-
-I've put an AI agent to work preparing removal requests and tracking responses. There's a certain satisfaction in using automation to clean up a mess that automation helped create.
-
-Some brokers respond. Others don't. Apparently an industry that can remember where I lived years ago has considerable difficulty finding my email.
-
-### Giving him something accurate to work with
-
-The uncomfortable part of this review is that some of the blame is mine. For most of my career, I expected the internet to represent me accurately while giving it very little current information to work with.
-
-That's an interesting approach to data governance for someone who gets paid to know better.
-
-So I built reginalcampbell.com as a professional record I maintain myself. It took more than one version to get right. Then I built an AI assistant that answers questions from that record. It made mistakes too. Early on, I asked it how many years I served in the Army and where I was stationed.
-
-It got both wrong.
-
-My military career. My data. My website. My AI assistant.
-
-I was running out of people to blame.
-
-The difference was that someone was responsible for finding and correcting its mistakes.
-
-Unfortunately, that someone was me.
-
-I didn't build an AI that couldn't be wrong. I built one whose mistakes I could investigate and correct. And a source of truth only stays true while somebody keeps it current. A record you stop maintaining is just a newer stale record.
-
-None of this guarantees that another AI assistant won't send me back to HawkGlides tomorrow. But anyone interested in getting the story right now has somewhere to look.
-
-Algorithms will keep describing me. They don't get to define me.
-
-## Run your own data quality review
-
-1. **Search.** Open a private browser window to reduce the influence of your browsing history, then try your full name, its variations, your profession, and your city.
-
-2. **Interview.** Ask a few AI assistants what they know about you and where they got it. Don't feed them your biography first.
-
-3. **Opt out.** Use each people-search site's removal process or a reputable tool that helps prepare the requests. Use a separate email address where you can, and check back periodically to see whether the listings return.
-
-4. **Maintain.** Keep one complete, current profile you control, and make your other profiles agree with it.
-
-5. **Alert.** Set a name alert and review new mentions every quarter. Consider it the performance review for the employee you never hired.
-
-## A meeting with management
+I can correct the information. The knowing was never his job.
 
 Digital Reggie isn't malicious. He's working with incomplete information and very little supervision.
 
