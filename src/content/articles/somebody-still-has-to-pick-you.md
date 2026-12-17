@@ -59,11 +59,13 @@ I have just described a hiring manager.
 
 My son is the family's resident computer genius now. We consult each other on ideas. He has not surpassed me. Not quite yet.
 
-By the time he was old enough to notice all that equipment, I was already a project manager. He grew up watching me fix things.
-
-I don't recall ever telling him how it started.
+He grew up watching me fix things. I don't recall ever telling him how it started.
 
 You know your pops can fix ish, son. I started because I needed the money, and I needed somebody to give me a shot.
+
+I told you that you had to pick something. You picked what I was doing.
+
+I kept track of everybody who didn't pick me. I missed that one.
 
 ---
 
