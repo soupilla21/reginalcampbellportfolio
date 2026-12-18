@@ -565,9 +565,19 @@ function show(n){
  }
  focusNext=false;syncFs();
 }
-function go(n){focusNext=true;const h=n?"#"+n:"#overview";if(location.hash!==h)location.hash=h;else show(n);}
-function fromHash(){const n=parseInt(location.hash.slice(1),10);show(isNaN(n)?0:n);}
+function go(n){
+ focusNext=true;
+ if(n){const h="#"+n;if(location.hash!==h)location.hash=h;else show(n);}
+ else{if(location.hash)history.pushState(null,"",location.pathname+location.search);show(0);}
+}
+function fromHash(){
+ const n=parseInt(location.hash.slice(1),10);
+ /* any old #overview (or other non-competency) link lands on the clean URL */
+ if(location.hash&&isNaN(n))history.replaceState(null,"",location.pathname+location.search);
+ show(isNaN(n)?0:n);
+}
 window.addEventListener("hashchange",fromHash);
+window.addEventListener("popstate",fromHash);
 
 /* ---------- full screen ---------- */
 const DE=document.documentElement;
