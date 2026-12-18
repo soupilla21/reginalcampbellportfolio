@@ -49,6 +49,15 @@
           "value": "noindex, nofollow"
         }
       ]
+    },
+    {
+      "source": "/delivery-lead(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        }
+      ]
     }
   ]
 }
