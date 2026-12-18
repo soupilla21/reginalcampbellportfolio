@@ -109,7 +109,7 @@ kbd{font-family:var(--sans);font-size:12px;border:1px solid var(--line2);border-
 .mrow.one{grid-template-columns:1fr}
 .mgroup{min-width:0}
 .mgroup.sc{border-left:1px solid var(--line);padding-left:clamp(18px,2.4vw,40px)}
-.mlist{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:16px clamp(16px,2vw,32px)}
+.mlist{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:16px clamp(16px,2vw,32px)}
 .metric .v{font-size:clamp(34px,3vw,52px);font-weight:500;line-height:1;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
 .metric .l{font-size:15px;color:var(--muted);margin-top:8px;line-height:1.4;max-width:230px}
 .metric.out .v{color:var(--a)}
@@ -150,11 +150,11 @@ kbd{font-family:var(--sans);font-size:12px;border:1px solid var(--line2);border-
 .down{padding-left:119px;color:var(--a);opacity:.7;line-height:0}
 .down svg{width:14px;height:14px}
 /* hub */
-.hubwrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px;align-items:center;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
-.hub{position:relative;aspect-ratio:1.6;min-height:200px}
-.hub svg{position:absolute;inset:0;width:100%;height:100%}
-.hub .hc{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:38%;text-align:center;border-radius:var(--r);padding:12px 10px;border:1px solid var(--a);background:color-mix(in srgb,var(--a) 10%,#16243B);font-weight:500;font-size:15px;line-height:1.35}
-.hub .hs{position:absolute;transform:translate(-50%,-50%);font-size:14px;padding:6px 9px;white-space:nowrap;background:#152238}
+.hubwrap{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:18px;align-items:center;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.hub{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr);grid-template-areas:". cu ." "te hc ve" "op . ex";gap:12px 12px;align-items:center;justify-items:center;padding:4px 0}
+.hub svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.hub .hc{grid-area:hc;position:relative;z-index:1;width:100%;text-align:center;border-radius:var(--r);padding:10px 10px;border:1px solid var(--a);background:color-mix(in srgb,var(--a) 10%,#16243B);font-weight:500;font-size:15px;line-height:1.35}
+.hub .hs{position:relative;z-index:1;font-size:14px;padding:6px 9px;text-align:center;background:#152238;max-width:100%}
 .uses{display:grid;gap:7px}
 /* risk */
 .rgrid{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;align-items:stretch}
@@ -246,9 +246,8 @@ dialog::backdrop{background:rgba(5,10,20,.75)}
  .vs{grid-template-columns:1fr}
  .stack .row{flex-wrap:wrap}.stack .row .chip{flex:1 1 40%}.shield{flex-wrap:wrap}
  .stack .rl{width:100%}.down{padding-left:0}
- .hub{aspect-ratio:auto;min-height:0;display:flex;flex-wrap:wrap;gap:6px}
+ .hub{display:flex;flex-wrap:wrap;gap:6px}
  .hub svg{display:none}
- .hub .hc,.hub .hs{position:static;transform:none;white-space:normal}
  .hub .hc{width:100%;order:-1}
  .aiev{grid-template-columns:1fr 1fr}
  .ctrl{flex-direction:column;gap:4px}
@@ -435,10 +434,9 @@ const VIS=[
   '<div class="stack"><div class="row"><span class="rl">Pressures</span>'+chips(["Competing priorities","Dependencies","Resource constraints"],"dash")+'</div>'+DOWN+
   '<div class="row"><span class="rl">My role</span><div class="shield">'+chips(["Shared priorities","Capacity planning","Delivery reviews","Escalation paths"])+'</div></div>'+DOWN+
   '<div class="row"><span class="rl">Team of nine</span>'+chips(["Data engineering","Integration","Analytics","Automation","Governance"],"on")+'</div></div>',
- (c)=>{const s=[["Customers",50,10],["Technical teams",15,32],["Vendors",85,32],["Operational stakeholders",21,86],["Executives",79,86]];
-  return metrics(c.st)+'<div class="hubwrap"><div class="hub"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+
-  s.map(p=>'<line x1="50" y1="50" x2="'+p[1]+'" y2="'+p[2]+'" stroke="'+ACC[3]+'" stroke-opacity=".3" stroke-width="1" vector-effect="non-scaling-stroke"/>').join("")+
-  '</svg><div class="hc">Shared objectives and success criteria</div>'+s.map(p=>'<div class="chip hs" style="left:'+p[1]+'%;top:'+p[2]+'%">'+e(p[0])+'</div>').join("")+'</div>'+
+ (c)=>{const s=[["Customers","cu"],["Technical teams","te"],["Vendors","ve"],["Operational stakeholders","op"],["Executives","ex"]];
+  return metrics(c.st)+'<div class="hubwrap"><div class="hub" id="hub"><svg aria-hidden="true"></svg><div class="hc">Shared objectives and success criteria</div>'+
+  s.map(p=>'<div class="chip hs" style="grid-area:'+p[1]+'">'+e(p[0])+'</div>').join("")+'</div>'+
   '<div class="uses"><div class="lab" style="margin:0 0 2px">Which then guided</div>'+chips(["Delivery milestones","Governance structures","Scope, schedule and quality","Usability and adoption"],"on")+'</div></div>';},
  ()=>'<div class="vtitle">Understand the workaround, then decide</div>'+flow([
    ["Before",chips(["Aging enterprise system","Shadow IT tools filling the gaps","Fragmented workflows"],"dash")],
@@ -446,7 +444,7 @@ const VIS=[
    ["After",chips(["One enterprise platform","Improved data accessibility and transparency","Standardized practices across three departments","Legacy workarounds not replicated"],"ok")]]),
  ()=>'<div class="vtitle">The technical solution depended on a shared business understanding.</div>'+flow([
    ["Three sources",chips(["Purchasing","Purchase card","Invoices"],"dash")+'<div style="font-size:12.5px;color:var(--dim);margin-top:4px;line-height:1.45">Same supplier, different names, identifiers and representations</div>'],
-   ["Facilitated agreement",'<div class="box acc" style="flex:1"><b>Common definitions</b>Business stakeholders, data engineers, architects and governance professionals agree on what constitutes a supplier.</div>'],
+   ["Facilitated agreement",'<div class="box acc" style="flex:1"><b>Common definitions</b>Shared definition of a supplier, agreed by business and technical leads.</div>'],
    ["Outcome",'<div class="box solid" style="flex:1"><b>Trusted supplier view</b>Three disparate data sources consolidated.</div>']]),
  ()=>'<div class="rgrid"><div><div class="vtitle">The system looked healthy. The evidence wasn\'t.</div><div class="vs">'+
   '<div class="box"><span class="tag" style="color:var(--dim)">What it showed</span><b>Functioning correctly</b>Emerging trends detected</div>'+
@@ -520,9 +518,18 @@ function render(i){
   '<div class="body'+(c.cases?" aiw":"")+'"><div class="panel">'+VIS[i](c)+'</div><aside class="side" aria-label="Leadership summary">'+side+'</aside></div>';
  railBtns.forEach((b,j)=>b.setAttribute("aria-current",j===i?"true":"false"));
  main.scrollTop=0;
+ requestAnimationFrame(drawHub);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(drawHub);
  if(window.innerWidth<=900)railBtns[i].scrollIntoView({block:"nearest",inline:"center"});
  syncFs();
 }
+function drawHub(){
+ const h=document.getElementById("hub");if(!h)return;const sv=h.querySelector("svg"),hb=h.getBoundingClientRect();
+ if(!hb.width)return;const c=h.querySelector(".hc").getBoundingClientRect(),cx=c.left+c.width/2-hb.left,cy=c.top+c.height/2-hb.top;
+ sv.setAttribute("viewBox","0 0 "+hb.width+" "+hb.height);
+ sv.innerHTML=[...h.querySelectorAll(".hs")].map(el=>{const r=el.getBoundingClientRect();
+  return '<line x1="'+cx+'" y1="'+cy+'" x2="'+(r.left+r.width/2-hb.left)+'" y2="'+(r.top+r.height/2-hb.top)+'" stroke="'+ACC[3]+'" stroke-opacity=".35" stroke-width="1"/>';}).join("");
+}
+window.addEventListener("resize",drawHub);
 function openStory(){
  if(cur<0)return;const c=D[cur];lastFrom=document.activeElement;
  $("#dlgKick").textContent=pad(cur)+" / 08 \u00b7 "+c.t;
