@@ -17,7 +17,7 @@ Well, shit.
 
 I'm old enough to remember getting past somebody's mama on the house phone before you could talk to them, and I now find myself increasingly irritated by things that don't affect me. The mere possibility of somebody taking a video call on speakerphone in a crowded restaurant is enough to raise my blood pressure. I'm not even at the restaurant. People are doing things I don't understand, enjoying things I don't care for and developing habits nobody asked me to evaluate. And yet, here I am. Evaluating.
 
-So, in the grand tradition of old men offering unsolicited advice to people who were perfectly happy before they met us: put your phone down and read something.
+So, young whippersnapper, in the grand tradition of old men offering unsolicited advice to people who were perfectly happy before they met us: put your phone down and read something.
 
 Actually, keep the phone. Books are on those things, too. I checked.
 
@@ -79,7 +79,7 @@ Reading doesn't guarantee anybody will give you an opportunity. Neither does a d
 
 I've met enough educated fools to give up the argument that reading automatically makes somebody wise. I've also known people without much formal education whose judgment I'd trust over that of far more credentialed people. Reading doesn't make you better than anybody. It gives you a chance to become a better reader, a more knowledgeable person and, maybe, a more capable thinker.
 
-Neglecting your own development while expecting your circumstances to improve? That's a hell of a strategy. Let me know how that works out.
+Neglecting your own development while expecting your circumstances to improve? That's a hell of a strategy. Wish in one hand and poop in the other, and see which one fills up first.
 
 ## Unfortunately, I Have a Mirror
 
@@ -97,13 +97,13 @@ I don't want to get so efficient at collecting answers that I lose my willingnes
 
 ## Now Get Off My Lawn
 
-I'm not recommending a book. I'm not giving you a reading challenge, asking you to commit to ten pages a day or suggesting a morning routine involving literature, meditation and a beverage made from something growing under a rock. I'm not your life coach.
+I'm not recommending a book. I'm not giving you a reading challenge, asking you to commit to ten pages a day or suggesting a morning routine involving literature, meditation and a beverage made from something growing under a rock. I'm not your life coach, and if you'd rather live on key takeaways, I ain't studdin' you.
 
 Read something that challenges you. Something written by somebody whose conclusions you disagree with. Something you can't comfortably explain after reading the headline. Read something that makes you realize how much you don't know.
 
 And for God's sake, let yourself be bored once in a while. Boredom is not a medical emergency. An unfamiliar word is not a crisis. Spending twenty minutes trying to understand something is not necessarily a waste of your time.
 
-We have libraries, academic journals, centuries of literature and technology that can help us understand almost any subject we care about. What a remarkably stupid time to decide that reading is too much trouble.
+We have libraries, academic journals, centuries of literature and technology that can help us understand almost any subject we care about. Most of it is free. You can be so broke you can't buy a flea a wrestling jacket and still walk out of a library with an armful of books. What a remarkably stupid time to decide that reading is too much trouble.
 
 Back in my day...
 
