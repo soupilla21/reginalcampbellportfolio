@@ -57,9 +57,9 @@ Why are we so comfortable assuming the mind runs on a different set of rules tha
 
 And that capacity compounds.
 
-In 2011, researchers Suzanne Mol and Adriana Bus published a meta-analysis of 99 studies covering roughly 7,700 participants, from infancy to early adulthood.<sup><a href="#source-1" id="ref-1">[1]</a></sup> Their findings supported a reciprocal relationship between print exposure and reading ability. Better readers tend to read more, and reading more makes better readers. Shocking, I know: doing something repeatedly can make you better at it. I realize this is devastating news for the shortcut industry. Decades earlier, psychologist Keith Stanovich gave the pattern a name: the Matthew effect in reading.<sup><a href="#source-2" id="ref-2">[2]</a></sup>
+In 2011, a pair of researchers went through 99 studies covering roughly 7,700 people, from babies to young adults, to answer a question any basketball coach could have answered for free.<sup><a href="#source-1" id="ref-1">[1]</a></sup> Better readers read more, and reading more makes better readers. Shocking, I know: doing something over and over makes you better at it. I realize this is devastating news for the shortcut industry. Another researcher had already named the pattern back in the '80s, borrowing from a Bible verse about the rich getting richer. He called it the Matthew effect.<sup><a href="#source-2" id="ref-2">[2]</a></sup> When the academics start quoting scripture, you know it's serious.
 
-Most of that research is about young people becoming readers. I don't see why the principle quits at 18. Think of it as compound interest for your vocabulary and knowledge. The more you read, the more you know. The more you know, the better equipped you are to understand what you read next.
+Most of that research is about kids learning to read, but compound interest doesn't stop on your 18th birthday. The more you read, the more you know. The more you know, the better equipped you are to understand what you read next.
 
 Disadvantages compound, too. People who struggle with reading may read less, which cuts off the very practice that would make reading easier. Struggling to read says nothing about how smart somebody is. It's one of the reasons opportunities, resources and support for building reading skills matter so much.
 
@@ -67,11 +67,11 @@ Which is why it's so ridiculous when those of us who already have the skill let 
 
 ## Capacity Is the Part You Control
 
-In 2011, Oxford researcher Mark Taylor analyzed 17,200 questionnaire responses from people born in Britain in 1970, comparing what they did in their spare time at 16 with their careers at 33.<sup><a href="#source-3" id="ref-3">[3]</a></sup> Teenagers who read books were more likely to hold professional or managerial jobs as adults, and none of the other out-of-school activities in the study showed that link.<sup><a href="#source-4" id="ref-4">[4]</a></sup>
+An Oxford researcher went through 17,200 questionnaires from Britons born in 1970 and compared what they did for fun at 16 with what they did for a living at 33.<sup><a href="#source-3" id="ref-3">[3]</a></sup> The kids who read books were more likely to end up in professional or managerial jobs. Sports didn't do it. Nothing else in the study did it.<sup><a href="#source-4" id="ref-4">[4]</a></sup>
 
 As a former collegiate athlete, I find this personally offensive.
 
-The odds of going to university were highest when teenagers combined reading with other pursuits, like playing an instrument or visiting museums.<sup><a href="#source-4" id="ref-4b">[4]</a></sup> So there's no need to cancel basketball practice and lock your kids in a library. The PlayStation is a separate conversation. The research also didn't show that reading caused the better jobs. Taylor himself allowed that students "already destined for better careers" may simply read more.<sup><a href="#source-3" id="ref-3b">[3]</a></sup> Please don't buy a bookshelf and start negotiating your next promotion.
+The odds of going to university were highest when teenagers combined reading with other pursuits, like playing an instrument or visiting museums.<sup><a href="#source-4" id="ref-4b">[4]</a></sup> So there's no need to cancel basketball practice and lock your kids in a library. The PlayStation is a separate conversation. And before anybody runs out and buys a bookshelf, the researcher himself allowed that kids "already destined for better careers" may simply have read more.<sup><a href="#source-3" id="ref-3b">[3]</a></sup> The books might be the symptom, not the cure. So please don't start negotiating your next promotion based on your Goodreads account.
 
 What reading does is build capabilities that travel well beyond the book. Comprehension, vocabulary, communication and the ability to follow a complicated argument are useful whether you're pursuing a degree, running a business or trying to figure out what you actually agreed to when you signed that contract.
 
