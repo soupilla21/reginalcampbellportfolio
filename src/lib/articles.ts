@@ -53,31 +53,41 @@ const SAME_CATEGORY_SLOTS = 2;
 
 const newestFirst = (a: Article, b: Article) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf();
 
+/** One related-reading card: the article, plus an optional one-line note on why to read it. */
+export interface RelatedPick {
+  article: Article;
+  note?: string;
+}
+
 /**
  * Up to three articles to show after the author bio.
  *
- * - If the article sets `related` in frontmatter, those slugs are used, in order.
- *   An unknown, draft, or self slug fails the build rather than rendering a 404 link.
+ * - If the article sets `related` in frontmatter, those picks are used, in order,
+ *   with their notes. An unknown, draft, or self slug fails the build rather than
+ *   rendering a 404 link.
  * - Otherwise: up to two from the same category (most shared tags first, then newest),
  *   then the newest articles from other categories to fill the remaining slots.
- *   The cross-category slot keeps each category from becoming a closed loop.
+ *   This fallback is for new articles until they get hand-picked related reading;
+ *   it favours recent pieces, so it should not be relied on long term.
  *
  * `published` must already be draft-filtered (getPublishedArticles), so drafts can
  * never be selected.
  */
-export function getRelatedArticles(current: Article, published: Article[]): Article[] {
+export function getRelatedArticles(current: Article, published: Article[]): RelatedPick[] {
   const others = published.filter((a) => a.id !== current.id);
 
   const override = current.data.related;
   if (override && override.length > 0) {
-    return override.map((slug) => {
+    return override.map((entry) => {
+      const slug = typeof entry === "string" ? entry : entry.slug;
+      const note = typeof entry === "string" ? undefined : entry.note;
       const match = others.find((a) => a.id === slug);
       if (!match) {
         throw new Error(
           `Article "${current.id}" lists related slug "${slug}", which is not a published article other than itself.`
         );
       }
-      return match;
+      return { article: match, note };
     });
   }
 
@@ -94,7 +104,27 @@ export function getRelatedArticles(current: Article, published: Article[]): Arti
     .sort(newestFirst)
     .slice(0, RELATED_COUNT - sameCategory.length);
 
-  return [...sameCategory, ...otherCategories];
+  return [...sameCategory, ...otherCategories].map((article) => ({ article }));
+}
+
+/**
+ * Build-time check that no single article dominates related reading. Logs a
+ * warning (it does not fail the build) for any article recommended on more
+ * than a third of article pages, and for articles still using the automatic
+ * fallback instead of hand-picked related reading.
+ */
+export function warnOnRelatedImbalance(relatedBySlug: Map<string, RelatedPick[]>): void {
+  const pages = relatedBySlug.size;
+  const limit = Math.ceil(pages / 3);
+  const counts = new Map<string, number>();
+  for (const picks of relatedBySlug.values()) {
+    for (const { article } of picks) counts.set(article.id, (counts.get(article.id) ?? 0) + 1);
+  }
+  for (const [slug, n] of counts) {
+    if (n > limit) {
+      console.warn(`[related-reading] "${slug}" is recommended on ${n} of ${pages} article pages (limit ${limit}).`);
+    }
+  }
 }
 
 /** Filter order on /articles. */

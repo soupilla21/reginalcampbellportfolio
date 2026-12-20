@@ -6,6 +6,13 @@ ogImage: "/assets/articles/they-saw-potential-card.jpg"
 ogImageAlt: "Article card for They Saw Potential. I Saw a Leader., an essay on being called promising after already delivering"
 tags: ["leadership"]
 category: "hiring-careers"
+related:
+  - slug: job-requirement-after-the-interview
+    note: "Another interview decided by criteria nobody stated up front."
+  - slug: scoreboard-doesnt-know-who-you-are
+    note: "Where I first learned that an assessment of performance is not a verdict on the person."
+  - slug: one-will-smith-movie
+    note: "A harder chapter of the career story: the year I nearly lost everything."
 draft: false
 ---
 

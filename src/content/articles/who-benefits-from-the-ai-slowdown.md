@@ -6,6 +6,13 @@ ogImage: "/assets/articles/who-benefits-from-the-ai-slowdown-card.jpg"
 ogImageAlt: "Abstract data center and circuit imagery illustrating an article about AI investment, infrastructure, and who benefits from selective AI adoption"
 tags: ["ai-governance", "enterprise-transformation"]
 category: "ai-technology"
+related:
+  - slug: nobody-asked-what-the-saved-time-was-for
+    note: "Inside the enterprise: why saved time becomes value only when leadership redesigns work."
+  - slug: the-product-review-nobody-ran
+    note: "The same evidence-first method, applied to hiring."
+  - slug: the-person-the-internet-thinks-you-are
+    note: "A personal case of AI getting the facts wrong, and who pays for the mistake."
 draft: false
 ---
 

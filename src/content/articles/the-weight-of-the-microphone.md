@@ -6,6 +6,13 @@ ogImage: "/assets/articles/the-weight-of-the-microphone-card.jpg"
 ogImageAlt: "Title card for an article on influence, leadership, and the difference between facts and convictions"
 tags: ["leadership"]
 category: "leadership"
+related:
+  - slug: executive-tax-on-profanity
+    note: "Another way authority changes your words: spend your emphasis carefully."
+  - slug: your-team-is-warning-you
+    note: "The other direction: what leaders miss when they stop listening."
+  - slug: started-a-fight-about-hell
+    note: "What happens when everyone is speaking and nobody is being heard."
 draft: false
 ---
 

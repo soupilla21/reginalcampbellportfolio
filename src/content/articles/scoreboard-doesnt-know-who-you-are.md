@@ -6,6 +6,13 @@ ogImage: "/assets/articles/scoreboard-doesnt-know-who-you-are-card.jpg"
 ogImageAlt: "Article card for The Scoreboard Doesn't Know Who You Are, an essay on separating honest assessment of performance from a verdict on worth"
 tags: ["leadership"]
 category: "leadership"
+related:
+  - slug: they-saw-potential
+    note: "When an assessment of the work starts to sound like a verdict on the person, this time in an interview."
+  - slug: somebody-still-has-to-pick-you
+    note: "Getting picked and passed over, years after the last game."
+  - slug: indispensable-is-what-we-call-a-bottleneck
+    note: "Why the best measure of a team is what it can do without its star."
 draft: false
 ---
 

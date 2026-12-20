@@ -6,6 +6,13 @@ ogImage: "/assets/articles/one-will-smith-movie-card.jpg"
 ogImageAlt: "Dark article card with the title The One Will Smith Movie That Broke Me Open, by Reginal Campbell"
 tags: ["leadership", "personal-essay"]
 category: "hiring-careers"
+related:
+  - slug: grief-i-used-to-judge
+    note: "Another season when discipline alone wasn't enough to get me through."
+  - slug: they-saw-potential
+    note: "The job search from the inside: being called promising after years of delivering."
+  - slug: somebody-still-has-to-pick-you
+    note: "On getting picked, getting passed over, and staying okay with it."
 draft: false
 ---
 

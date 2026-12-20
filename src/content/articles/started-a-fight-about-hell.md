@@ -6,6 +6,13 @@ ogImage: "/assets/articles/started-a-fight-about-hell-card.jpg"
 ogImageAlt: "Dark title card reading 'I Started a Fight About Hell Over a Tupac Video', a personal essay on talking past each other"
 tags: ["personal-essay"]
 category: "life-society"
+related:
+  - slug: apparently-im-a-man-of-faith
+    note: "Where a religious skeptic actually stands on faith."
+  - slug: the-sade-delusion
+    note: "Another round with my wife, this one about music, with lower stakes."
+  - slug: your-team-is-warning-you
+    note: "The leadership version of the same failure: talking without listening."
 draft: false
 ---
 

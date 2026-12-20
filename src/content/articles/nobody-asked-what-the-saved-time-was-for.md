@@ -6,6 +6,13 @@ ogImage: "/assets/articles/nobody-asked-what-the-saved-time-was-for-card.jpg"
 ogImageAlt: "Dark title card reading 'Nobody Asked What the Saved Time Was For.' · Reginal Campbell, reginalcampbell.com/articles"
 tags: ["ai-governance", "enterprise-transformation"]
 category: "ai-technology"
+related:
+  - slug: who-benefits-from-the-ai-slowdown
+    note: "Who actually captures the value AI creates, and why it isn't spread evenly."
+  - slug: accountability-without-authority
+    note: "Why AI's gains stall when leaders leave the hard decisions unmade."
+  - slug: get-off-my-lawn
+    note: "The personal version: what we give up when every shortcut gets taken."
 draft: false
 ---
 

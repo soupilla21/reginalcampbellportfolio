@@ -6,6 +6,13 @@ ogImage: "/assets/articles/betrayal-after-the-betrayal-card.jpg"
 ogImageAlt: "The Betrayal After the Betrayal, a personal essay by Reginal Campbell"
 tags: ["personal-essay"]
 category: "life-society"
+related:
+  - slug: i-wont-make-you-prove-it
+    note: "The other side of trust: what loyalty costs, and what you shouldn't ask a friend to prove."
+  - slug: somebody-still-has-to-pick-you
+    note: "On telling a friend I was okay with something, and what that honesty cost."
+  - slug: the-weight-of-the-microphone
+    note: "Why the line between what you know and what you believe matters most when others are listening."
 draft: false
 ---
 

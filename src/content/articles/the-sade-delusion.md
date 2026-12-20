@@ -5,6 +5,13 @@ pubDate: 2026-11-07
 ogImage: "/assets/articles/the-sade-delusion-card.jpg"
 ogImageAlt: "Title card for The Sade Delusion, a humorous essay on marriage by Reginal Campbell"
 category: "life-society"
+related:
+  - slug: started-a-fight-about-hell
+    note: "Another family debate where nobody was really listening."
+  - slug: apparently-im-a-man-of-faith
+    note: "A pessimist on what he believes in anyway."
+  - slug: get-off-my-lawn
+    note: "More unsolicited advice from an old man, aimed at himself first."
 draft: false
 ---
 

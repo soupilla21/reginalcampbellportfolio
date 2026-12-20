@@ -6,6 +6,13 @@ ogImage: "/assets/articles/four-sentences-nobody-reads-card.jpg"
 ogImageAlt: "Dark title card for an article about employee referrals, reading The Four Sentences Nobody Reads"
 tags: ["enterprise-transformation"]
 category: "hiring-careers"
+related:
+  - slug: how-we-broke-hiring-and-how-we-can-rebuild-it
+    note: "The bigger picture behind the referral problem, and how the system could be rebuilt."
+  - slug: the-product-review-nobody-ran
+    note: "A feature-by-feature audit of hiring, including where referrals fit."
+  - slug: job-requirement-after-the-interview
+    note: "Another hiring signal that nobody owns: the test you learn about after it is over."
 draft: false
 ---
 

@@ -6,6 +6,13 @@ ogImage: "/assets/articles/executive-tax-on-profanity-card.jpg"
 ogImageAlt: "Dark article card with the title The Executive Tax on Profanity, by Reginal Campbell"
 tags: ["leadership"]
 category: "leadership"
+related:
+  - slug: the-weight-of-the-microphone
+    note: "Same principle, different tool: authority raises the cost of every word you use."
+  - slug: started-a-fight-about-hell
+    note: "What I learned at the dinner table about speaking versus being heard."
+  - slug: case-for-nicknames
+    note: "Another look at how who we are at home shows up, or doesn't, at work."
 draft: false
 ---
 

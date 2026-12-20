@@ -6,6 +6,13 @@ ogImage: "/assets/articles/the-product-review-nobody-ran-card.jpg"
 ogImageAlt: "Abstract illustration of a broken pipeline and dashboard, representing an article auditing the hiring process like a failing product"
 tags: ["enterprise-transformation", "delivery"]
 category: "hiring-careers"
+related:
+  - slug: how-we-broke-hiring-and-how-we-can-rebuild-it
+    note: "The big-picture companion: how the hiring system broke and how it could be rebuilt."
+  - slug: four-sentences-nobody-reads
+    note: "One broken piece up close: the referral recommendation nobody owns."
+  - slug: who-benefits-from-the-ai-slowdown
+    note: "The same evidence-first approach, this time applied to AI's uneven payoff."
 draft: false
 ---
 

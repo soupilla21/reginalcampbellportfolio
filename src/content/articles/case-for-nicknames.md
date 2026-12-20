@@ -6,6 +6,13 @@ ogImage: "/assets/articles/case-for-nicknames-card.jpg"
 ogImageAlt: "Dark article card reading A Case for Nicknames, a leadership essay by Reginal Campbell on names, identity, and workplace culture"
 tags: ["leadership"]
 category: "life-society"
+related:
+  - slug: the-person-the-internet-thinks-you-are
+    note: "Another name I didn't choose: the version of me an AI made up."
+  - slug: what-you-owe-the-place-you-escaped
+    note: "Identity and origin again: what success owes the place and the people who knew you first."
+  - slug: they-saw-potential
+    note: "What a stranger sees when your story has to fit inside an interview."
 draft: false
 ---
 

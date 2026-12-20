@@ -6,6 +6,13 @@ ogImage: "/assets/articles/somebody-still-has-to-pick-you-card.jpg"
 ogImageAlt: "Dark title card reading 'Somebody Still Has to Pick You', a personal essay on preparation, rejection, and a father and son"
 tags: ["personal-essay"]
 category: "life-society"
+related:
+  - slug: scoreboard-doesnt-know-who-you-are
+    note: "An earlier lesson about losing, and why it isn't a verdict on who you are."
+  - slug: they-saw-potential
+    note: "On being called promising after delivering, and what that word leaves out."
+  - slug: i-wont-make-you-prove-it
+    note: "More on friendship and on what we ask the people we love to prove."
 draft: false
 ---
 
