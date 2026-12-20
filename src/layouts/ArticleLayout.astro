@@ -1,6 +1,7 @@
 ---
 import Analytics from "../components/Analytics.astro";
 import SiteNav from "../components/SiteNav.astro";
+import SubscribeForm from "../components/SubscribeForm.astro";
 import type { RelatedPick } from "../lib/articles";
 import RelatedReading from "../components/RelatedReading.astro";
 import TrackClicks from "../components/TrackClicks.astro";
@@ -93,7 +94,14 @@ const blogPostingJsonLd = {
         <slot />
       </div>
     </article>
+    {slug !== "why-this-platform-exists" && (
+      <SubscribeForm variant="article" source={slug} />
+    )}
     <RelatedReading fromSlug={slug} articles={related} />
+
+    <footer class="mt-16 border-t border-white/10 pt-6">
+      <SubscribeForm variant="footer" source="footer" />
+    </footer>
   </main>
 
   <script is:inline>

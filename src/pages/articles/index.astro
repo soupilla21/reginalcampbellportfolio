@@ -1,6 +1,7 @@
 ---
 import Analytics from "../../components/Analytics.astro";
 import SiteNav from "../../components/SiteNav.astro";
+import SubscribeForm from "../../components/SubscribeForm.astro";
 import "../../styles/global.css";
 import TrackClicks from "../../components/TrackClicks.astro";
 import {
@@ -114,6 +115,10 @@ const description = "Essays by Reginal Campbell on leadership, hiring and career
         </section>
       </>
     )}
+
+    <footer class="mt-16 border-t border-white/10 pt-6">
+      <SubscribeForm variant="footer" source="footer" />
+    </footer>
   </main>
   <script is:inline>
     // Category filter. Every card is in the HTML; this only hides and shows them.
