@@ -15,7 +15,7 @@ I had every intention of becoming a cool old man. I would understand the younger
 
 Well, shit.
 
-I'm old enough to remember getting past somebody's mama on the house phone before you could talk to them, and I now find myself increasingly irritated by things that don't affect me. The mere possibility of somebody taking a video call on speakerphone in a crowded restaurant is enough to raise my blood pressure. I'm not even at the restaurant. People are doing things I don't understand, enjoying things I don't care for and developing habits nobody asked me to evaluate. And yet, here I am. Evaluating.
+I'm old enough to remember rotary phones, and the 100-foot cord that let you drag the house phone into the farthest room you could find just to keep a conversation private. Everybody in the house tripped over that cord, and nobody complained, because privacy was worth a twisted ankle. Now I find myself increasingly irritated by things that don't affect me. The mere possibility of somebody taking a video call on speakerphone in a crowded restaurant is enough to raise my blood pressure. I'm not even at the restaurant. People are doing things I don't understand, enjoying things I don't care for and developing habits nobody asked me to evaluate. And yet, here I am. Evaluating.
 
 So, young whippersnapper, in the grand tradition of old men offering unsolicited advice to people who were perfectly happy before they met us: put your phone down and read something.
 
