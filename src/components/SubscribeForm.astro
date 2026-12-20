@@ -1,9 +1,15 @@
 ---
+// variant "article": the block after an article's closing bio. source is the
+// article slug and becomes utm_campaign.
+// variant "footer": the compact form in a page footer. page (optional) names
+// the page it sits on and becomes utm_campaign, so signups can be traced to
+// the page that produced them.
 type Props =
   | { variant: "article"; source: string }
-  | { variant: "footer"; source: "footer" };
+  | { variant: "footer"; source: "footer"; page?: string };
 
 const { variant, source } = Astro.props;
+const page = variant === "footer" ? Astro.props.page : undefined;
 
 const isArticle = variant === "article";
 
@@ -19,6 +25,8 @@ action.searchParams.set(
 
 if (isArticle) {
   action.searchParams.set("utm_campaign", source);
+} else if (page) {
+  action.searchParams.set("utm_campaign", page);
 }
 
 const prefix = "reggie-subscribe-" + variant;
@@ -75,7 +83,7 @@ const privacyId = prefix + "-privacy";
         "flex flex-wrap items-center gap-2 min-w-0",
         isArticle
           ? "w-full"
-          : "grow shrink basis-[20rem]"
+          : "grow shrink basis-[20rem] max-w-xl"
       ]}
     >
       <label
