@@ -7,6 +7,13 @@ ogImageAlt: "Dark card with the quote 'I won't abandon you. And I won't make you
 tags: ["leadership"]
 category: "life-society"
 featured: 3
+related:
+  - slug: betrayal-after-the-betrayal
+    note: "What happens when trust breaks, and the second betrayal that can follow."
+  - slug: somebody-still-has-to-pick-you
+    note: "Getting passed over, and how honest to be with a friend about it."
+  - slug: where-his-daddy-is
+    note: "Loyalty as showing up: the walks my uncle and I took after my father died."
 draft: false
 ---
 

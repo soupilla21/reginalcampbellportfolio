@@ -6,6 +6,13 @@ ogImage: "/assets/articles/accountability-without-authority-card.jpg"
 ogImageAlt: "Dark article card titled Accountability Without Authority Is Not Delegation, on how executives own program outcomes"
 tags: ["leadership", "enterprise-transformation"]
 category: "leadership"
+related:
+  - slug: your-team-is-warning-you
+    note: "The other half of the problem: leaders who hear the warning and file it as resistance."
+  - slug: stopped-being-mine
+    note: "What changed when I stopped sending work back without saying what it needed."
+  - slug: indispensable-is-what-we-call-a-bottleneck
+    note: "Why the person everyone depends on is often a decision the organization avoided."
 draft: false
 ---
 

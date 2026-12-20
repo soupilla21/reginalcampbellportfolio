@@ -1,16 +1,22 @@
 ---
 import { render } from "astro:content";
-import { getPublishedArticles, calculateReadingTime, getRelatedArticles } from "../../lib/articles";
+import { getPublishedArticles, calculateReadingTime, getRelatedArticles, warnOnRelatedImbalance } from "../../lib/articles";
 import ArticleLayout from "../../layouts/ArticleLayout.astro";
 
 export async function getStaticPaths() {
   const articles = await getPublishedArticles();
+  const relatedBySlug = new Map(articles.map((article) => [article.id, getRelatedArticles(article, articles)]));
+  warnOnRelatedImbalance(relatedBySlug);
+  const fallback = articles.filter((a) => !a.data.related?.length).map((a) => a.id);
+  if (fallback.length > 0) {
+    console.warn(`[related-reading] Using automatic picks (no hand-picked related): ${fallback.join(", ")}`);
+  }
   return articles.map((article) => ({
     params: { slug: article.id },
     props: {
       article,
       readingTime: calculateReadingTime(article.body ?? ""),
-      related: getRelatedArticles(article, articles),
+      related: relatedBySlug.get(article.id) ?? [],
     },
   }));
 }

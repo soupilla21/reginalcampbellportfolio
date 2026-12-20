@@ -5,6 +5,13 @@ pubDate: 2026-08-13
 ogImage: "/assets/articles/chicago-teen-takeovers-the-story-before-downtown-card.jpg"
 ogImageAlt: "Chicago skyline and downtown streets illustrating an article about teen gatherings, curfews, and neighborhood disinvestment"
 category: "life-society"
+related:
+  - slug: what-you-owe-the-place-you-escaped
+    note: "A personal take on the same disinvestment, from someone who left and still owes it."
+  - slug: how-we-broke-hiring-and-how-we-can-rebuild-it
+    note: "Another system that treats the symptoms and keeps meeting the same crisis."
+  - slug: the-weight-of-the-microphone
+    note: "On separating what we know from what we believe before we speak about it publicly."
 draft: false
 ---
 

@@ -6,6 +6,13 @@ ogImage: "/assets/articles/stopped-being-mine-card.jpg"
 ogImageAlt: "Article card for It Got Better When It Stopped Being Mine, an essay on leadership and learning to appreciate a team's unexpected approach"
 tags: ["leadership"]
 category: "leadership"
+related:
+  - slug: indispensable-is-what-we-call-a-bottleneck
+    note: "Why holding on to the work makes you the bottleneck, however much people like you."
+  - slug: your-team-is-warning-you
+    note: "What you miss when you treat your team's pushback as resistance."
+  - slug: accountability-without-authority
+    note: "What a team needs from a leader instead: decisions, not just more rounds of feedback."
 draft: false
 ---
 

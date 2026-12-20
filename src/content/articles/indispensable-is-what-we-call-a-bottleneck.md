@@ -6,6 +6,13 @@ ogImage: "/assets/articles/indispensable-is-what-we-call-a-bottleneck-card.jpg"
 ogImageAlt: "Dark card with an amber Article, Leadership label, the title Indispensable Is What We Call a Bottleneck When We Like the Person, and the subtitle What if the better measure is what a team can do without you?"
 tags: ["leadership"]
 category: "leadership"
+related:
+  - slug: stopped-being-mine
+    note: "What happened when I finally let the team own the work."
+  - slug: accountability-without-authority
+    note: "How leaders create bottlenecks by keeping the authority and handing off the blame."
+  - slug: scoreboard-doesnt-know-who-you-are
+    note: "What a losing college team taught me about judging performance without judging the person."
 draft: false
 ---
 

@@ -6,7 +6,13 @@ ogImage: "/assets/articles/your-team-is-warning-you-card.jpg"
 ogImageAlt: "Dark title card reading 'Your Team Is Warning You', an essay on leaders who treat warnings as resistance"
 tags: ["leadership", "personal-essay"]
 category: "leadership"
-related: ["nobody-asked-what-the-saved-time-was-for", "accountability-without-authority", "who-benefits-from-the-ai-slowdown"]
+related:
+  - slug: accountability-without-authority
+    note: "What happens when leaders hold on to the authority but not the decisions."
+  - slug: stopped-being-mine
+    note: "A story of hearing the team too late, and what changed when I did."
+  - slug: nobody-asked-what-the-saved-time-was-for
+    note: "The AI version: gains that stall when nobody redesigns the work."
 draft: false
 ---
 

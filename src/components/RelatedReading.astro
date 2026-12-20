@@ -3,12 +3,11 @@
 // the <article> element, so it is not part of the counted body or the
 // read-depth measurement. Clicks send a GA `related_click` event through
 // TrackClicks (params: from_slug, to_slug, position).
-import type { CollectionEntry } from "astro:content";
-import { CATEGORY_LABELS, calculateReadingTime } from "../lib/articles";
+import { CATEGORY_LABELS, calculateReadingTime, type RelatedPick } from "../lib/articles";
 
 interface Props {
   fromSlug: string;
-  articles: CollectionEntry<"articles">[];
+  articles: RelatedPick[];
 }
 
 const { fromSlug, articles } = Astro.props;
@@ -17,7 +16,7 @@ const { fromSlug, articles } = Astro.props;
   <aside class="mt-16 pt-10 border-t border-white/10" aria-labelledby="related-reading-heading">
     <h2 id="related-reading-heading" class="text-amber-400 font-mono text-sm uppercase tracking-wider">Related reading</h2>
     <ul class="mt-6 space-y-4">
-      {articles.map((article, i) => (
+      {articles.map(({ article, note }, i) => (
         <li>
           <a
             href={`/articles/${article.id}`}
@@ -31,6 +30,7 @@ const { fromSlug, articles } = Astro.props;
               {CATEGORY_LABELS[article.data.category]} · {calculateReadingTime(article.body ?? "")}-minute read
             </span>
             <span class="block text-lg font-bold mt-2 text-white">{article.data.title}</span>
+            {note && <span class="block text-neutral-300 text-sm mt-2 leading-relaxed">{note}</span>}
           </a>
         </li>
       ))}

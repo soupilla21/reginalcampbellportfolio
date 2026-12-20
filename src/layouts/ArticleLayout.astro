@@ -1,6 +1,7 @@
 ---
 import Analytics from "../components/Analytics.astro";
 import SiteNav from "../components/SiteNav.astro";
+import type { RelatedPick } from "../lib/articles";
 import RelatedReading from "../components/RelatedReading.astro";
 import TrackClicks from "../components/TrackClicks.astro";
 import type { CollectionEntry } from "astro:content";
@@ -16,7 +17,7 @@ interface Props {
   slug: string;
   canonical?: string;
   readingTime?: number;
-  related?: CollectionEntry<"articles">[];
+  related?: RelatedPick[];
 }
 
 const { title, description, pubDate, updatedDate, ogImage, ogImageAlt, slug, canonical, readingTime, related = [] } = Astro.props;

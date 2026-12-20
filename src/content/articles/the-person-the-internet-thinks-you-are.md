@@ -6,7 +6,13 @@ ogImage: "/assets/articles/the-person-the-internet-thinks-you-are-card.jpg"
 ogImageAlt: "Dark title card reading 'The Person the Internet Thinks You Are', a personal essay on digital identity"
 tags: ["ai-governance", "personal-essay"]
 category: "life-society"
-related: ["case-for-nicknames", "the-weight-of-the-microphone", "job-requirement-after-the-interview"]
+related:
+  - slug: case-for-nicknames
+    note: "Another name I didn't choose, and why the right question is how people actually know you."
+  - slug: the-weight-of-the-microphone
+    note: "Why the line between what we know and what we believe matters, especially online."
+  - slug: job-requirement-after-the-interview
+    note: "What happens when you're judged on a version of yourself you never saw."
 draft: false
 ---
 

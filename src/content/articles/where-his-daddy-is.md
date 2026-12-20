@@ -6,6 +6,13 @@ ogImage: "/assets/articles/where-his-daddy-is-card.jpg"
 ogImageAlt: "Dark title card reading Where His Daddy Is?, an essay by Reginal Campbell on leadership and the people outside the room"
 tags: ["leadership"]
 category: "leadership"
+related:
+  - slug: grief-i-used-to-judge
+    note: "The same loss seen from the inside: grief that discipline couldn't fix."
+  - slug: what-i-hear-when-you-thank-me
+    note: "Another kind of service, and what I hear when someone thanks me for it."
+  - slug: what-you-owe-the-place-you-escaped
+    note: "Responsibility on a bigger scale: what success owes the people who didn't get the same chances."
 draft: false
 ---
 

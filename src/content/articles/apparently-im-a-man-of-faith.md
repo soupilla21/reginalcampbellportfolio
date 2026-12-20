@@ -6,6 +6,13 @@ ogImage: "/assets/articles/apparently-im-a-man-of-faith-card.jpg"
 ogImageAlt: "Dark title card reading 'Apparently, I'm a Man of Faith', a personal essay on prediction, conviction, and belief"
 tags: ["personal-essay"]
 category: "life-society"
+related:
+  - slug: started-a-fight-about-hell
+    note: "Faith again, this time argued out loud with my wife and my aunt."
+  - slug: grief-i-used-to-judge
+    note: "What happened to my belief in discipline when my father and my uncle died."
+  - slug: one-will-smith-movie
+    note: "The year I nearly lost everything, and the phone call that let me breathe."
 draft: false
 ---
 

@@ -6,6 +6,13 @@ ogImage: "/assets/articles/job-requirement-after-the-interview-card.jpg"
 ogImageAlt: "Dark card with an amber Article, Leadership label, the title The Job Requirement You Learn About After the Interview, and the subtitle If a demonstration will decide the hire, it belongs in the invitation."
 tags: ["leadership"]
 category: "hiring-careers"
+related:
+  - slug: they-saw-potential
+    note: "Another interview, and what gets lost translating real work for a stranger."
+  - slug: four-sentences-nobody-reads
+    note: "Another part of hiring that matters and that nobody owns."
+  - slug: somebody-still-has-to-pick-you
+    note: "On getting passed over, and what to do with that feeling."
 draft: false
 ---
 

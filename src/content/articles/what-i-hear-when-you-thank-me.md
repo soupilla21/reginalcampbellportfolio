@@ -6,6 +6,13 @@ ogImage: "/assets/articles/what-i-hear-when-you-thank-me-card.jpg"
 ogImageAlt: "Dark article card with the title What I Hear When You Thank Me for My Service, by Reginal Campbell"
 tags: ["personal-essay", "leadership"]
 category: "life-society"
+related:
+  - slug: what-you-owe-the-place-you-escaped
+    note: "Another obligation that's hard to name: what success owes the people who never got the same choices."
+  - slug: grief-i-used-to-judge
+    note: "Another time I knew what to say but not what to feel: losing my father and my uncle."
+  - slug: where-his-daddy-is
+    note: "On the responsibilities we take on without being asked."
 draft: false
 ---
 

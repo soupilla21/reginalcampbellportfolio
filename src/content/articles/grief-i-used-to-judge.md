@@ -6,6 +6,13 @@ ogImage: "/assets/articles/grief-i-used-to-judge-card.jpg"
 ogImageAlt: "Dark title card reading 'The Grief I Used to Judge' by Reginal Campbell, reginalcampbell.com/articles"
 tags: ["personal-essay"]
 category: "life-society"
+related:
+  - slug: where-his-daddy-is
+    note: "A different reflection on loss, family and the responsibilities we quietly take on."
+  - slug: one-will-smith-movie
+    note: "Another hard year, and the phone call that let me breathe."
+  - slug: apparently-im-a-man-of-faith
+    note: "What a skeptic believes in when the work doesn't feel like enough."
 draft: false
 ---
 
