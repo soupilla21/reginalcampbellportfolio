@@ -1,0 +1,123 @@
+---
+type Props =
+  | { variant: "article"; source: string }
+  | { variant: "footer"; source: "footer" };
+
+const { variant, source } = Astro.props;
+
+const isArticle = variant === "article";
+
+const action = new URL(
+  "https://buttondown.com/api/emails/embed-subscribe/reginalcampbell"
+);
+
+action.searchParams.set("utm_source", "site");
+action.searchParams.set(
+  "utm_medium",
+  isArticle ? "article-end" : source
+);
+
+if (isArticle) {
+  action.searchParams.set("utm_campaign", source);
+}
+
+const prefix = "reggie-subscribe-" + variant;
+const headingId = prefix + "-heading";
+const emailId = prefix + "-email";
+const privacyId = prefix + "-privacy";
+---
+
+<div
+  class:list={[
+    "w-full min-w-0",
+    isArticle
+      ? "mt-10 rounded-2xl border border-white/10 bg-neutral-900/40 p-5 sm:p-6"
+      : ""
+  ]}
+>
+  <form
+    method="post"
+    action={action.toString()}
+    aria-labelledby={headingId}
+    class:list={[
+      "w-full",
+      isArticle
+        ? "space-y-4"
+        : "flex flex-wrap items-center gap-x-4 gap-y-3"
+    ]}
+  >
+    {isArticle ? (
+      <div>
+        <h2
+          id={headingId}
+          class="text-xl font-bold text-white"
+        >
+          A Note from Reggie
+        </h2>
+
+        <p class="mt-2 text-sm leading-relaxed text-neutral-300">
+          Essays about leadership, work, people, and the things I'm still trying to figure out.
+        </p>
+      </div>
+    ) : (
+      <p
+        id={headingId}
+        class="text-sm font-semibold text-white"
+      >
+        A Note from Reggie
+      </p>
+    )}
+
+    <input type="hidden" name="embed" value="1" />
+
+    <div
+      class:list={[
+        "flex flex-wrap items-center gap-2 min-w-0",
+        isArticle
+          ? "w-full"
+          : "grow shrink basis-[20rem]"
+      ]}
+    >
+      <label
+        for={emailId}
+        class:list={[
+          "text-sm font-medium text-neutral-200",
+          isArticle ? "w-full" : ""
+        ]}
+      >
+        Email address
+      </label>
+
+      <input
+        id={emailId}
+        name="email"
+        type="email"
+        required
+        autocomplete="email"
+        placeholder="you@example.com"
+        aria-describedby={privacyId}
+        class="min-w-0 max-w-full grow shrink basis-[10rem] min-h-[44px] rounded-lg border border-neutral-500 bg-neutral-900 px-3 py-2 text-sm text-white placeholder:text-neutral-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400"
+      />
+
+      <button
+        type="submit"
+        class="min-h-[44px] shrink-0 rounded-lg bg-amber-500 px-4 py-2 text-sm font-semibold text-black hover:bg-amber-400 transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400"
+      >
+        Keep me posted
+      </button>
+    </div>
+
+    <p
+      id={privacyId}
+      class="w-full text-xs leading-relaxed text-neutral-400"
+    >
+      No spam. Unsubscribe anytime.
+      <a
+        href="https://buttondown.com"
+        class="underline underline-offset-2 hover:text-white"
+      >
+        Powered by Buttondown.
+      </a>
+    </p>
+  </form>
+</div>
