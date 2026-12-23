@@ -11,8 +11,8 @@ related:
     note: "If AI saves us time, what are we going to do with it? Leadership hasn't decided."
   - slug: the-person-the-internet-thinks-you-are
     note: "What happens when we trust a machine's summary: the made-up version of me an AI produced."
-  - slug: the-weight-of-the-microphone
-    note: "Why knowing the difference between what we know and what we believe takes real work."
+  - slug: group-chat-nobody-wins
+    note: "Same old man, new complaint: a family group chat where every generation blames the other."
 draft: false
 ---
 
