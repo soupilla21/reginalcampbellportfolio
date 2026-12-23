@@ -10,8 +10,8 @@ featured: 1
 related:
   - slug: chicago-teen-takeovers-the-story-before-downtown
     note: "The policy side: why Chicago keeps starting the story in the middle."
-  - slug: case-for-nicknames
-    note: "On names, identity, and the difference between what's on paper and what the people who know you call you."
+  - slug: group-chat-nobody-wins
+    note: "Hard work, advantages and luck, argued out in a family group chat."
   - slug: what-i-hear-when-you-thank-me
     note: "Another kind of debt that's hard to put into words."
 draft: false
