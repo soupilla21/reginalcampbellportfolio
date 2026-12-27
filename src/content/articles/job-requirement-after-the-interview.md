@@ -11,8 +11,8 @@ related:
     note: "Another interview, and what gets lost translating real work for a stranger."
   - slug: four-sentences-nobody-reads
     note: "Another part of hiring that matters and that nobody owns."
-  - slug: somebody-still-has-to-pick-you
-    note: "On getting passed over, and what to do with that feeling."
+  - slug: built-a-website-for-a-job
+    note: "More interview prep nobody asked for, this time in the form of a website."
 draft: false
 ---
 

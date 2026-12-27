@@ -12,8 +12,8 @@ related:
     note: "The follow-up: a feature-by-feature audit of what is broken and what the evidence supports."
   - slug: four-sentences-nobody-reads
     note: "One broken piece up close: the referral that never reaches the person making the decision."
-  - slug: they-saw-potential
-    note: "What the broken system feels like from the candidate's chair."
+  - slug: built-a-website-for-a-job
+    note: "The same broken system from the job seeker's desk, with jokes and two websites."
 draft: false
 ---
 

@@ -9,8 +9,8 @@ category: "hiring-careers"
 related:
   - slug: grief-i-used-to-judge
     note: "Another season when discipline alone wasn't enough to get me through."
-  - slug: they-saw-potential
-    note: "The job search from the inside: being called promising after years of delivering."
+  - slug: built-a-website-for-a-job
+    note: "Out of work again, years later, and a little funnier about it."
   - slug: somebody-still-has-to-pick-you
     note: "On getting picked, getting passed over, and staying okay with it."
 draft: false
