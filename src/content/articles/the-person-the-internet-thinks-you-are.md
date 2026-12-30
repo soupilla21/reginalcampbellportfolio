@@ -11,8 +11,8 @@ related:
     note: "Another name I didn't choose, and why the right question is how people actually know you."
   - slug: the-weight-of-the-microphone
     note: "Why the line between what we know and what we believe matters, especially online."
-  - slug: job-requirement-after-the-interview
-    note: "What happens when you're judged on a version of yourself you never saw."
+  - slug: please-dont-take-my-phone
+    note: "How much of my life I've handed to a device I have to remember to charge."
 draft: false
 ---
 

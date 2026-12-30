@@ -9,8 +9,8 @@ category: "hiring-careers"
 related:
   - slug: somebody-still-has-to-pick-you
     note: "On getting picked, getting passed over, and telling a friend I was okay with it."
-  - slug: how-we-broke-hiring-and-how-we-can-rebuild-it
-    note: "The research behind the frustration: how both sides broke hiring, and what could fix it."
+  - slug: please-dont-take-my-phone
+    note: "A hiring system goes down, I have opinions, and then I check my own backup plan."
   - slug: apparently-im-a-man-of-faith
     note: "Where my \"OUTSTANDING!\" comes from, and what it usually covers up."
 draft: false
