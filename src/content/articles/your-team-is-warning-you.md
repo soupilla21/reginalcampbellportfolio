@@ -11,8 +11,8 @@ related:
     note: "What happens when leaders hold on to the authority but not the decisions."
   - slug: stopped-being-mine
     note: "A story of hearing the team too late, and what changed when I did."
-  - slug: nobody-asked-what-the-saved-time-was-for
-    note: "The AI version: gains that stall when nobody redesigns the work."
+  - slug: i-take-full-responsibility
+    note: "What happens after the plan fails, and who loses a job for it."
 draft: false
 ---
 

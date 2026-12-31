@@ -11,8 +11,8 @@ related:
     note: "The other half of the problem: leaders who hear the warning and file it as resistance."
   - slug: stopped-being-mine
     note: "What changed when I stopped sending work back without saying what it needed."
-  - slug: indispensable-is-what-we-call-a-bottleneck
-    note: "Why the person everyone depends on is often a decision the organization avoided."
+  - slug: i-take-full-responsibility
+    note: "What it costs a leader to say \"I take responsibility,\" and who pays the rest."
 draft: false
 ---
 
