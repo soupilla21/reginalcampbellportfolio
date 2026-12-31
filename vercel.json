@@ -32,6 +32,18 @@
       "destination": "https://tig-brown-coaching-portal.vercel.app/clients/tia-brown/:path*"
     },
     {
+      "source": "/dj-howie",
+      "destination": "https://dj-howie-studio.vercel.app/dj-howie"
+    },
+    {
+      "source": "/dj-howie/",
+      "destination": "https://dj-howie-studio.vercel.app/dj-howie"
+    },
+    {
+      "source": "/dj-howie/:path*",
+      "destination": "https://dj-howie-studio.vercel.app/dj-howie/:path*"
+    },
+    {
       "source": "/ask/",
       "destination": "https://portfolio-intelligence-bot.netlify.app/"
     },
