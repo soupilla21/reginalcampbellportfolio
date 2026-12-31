@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DJ Howie, your party on the poster</title>
+<meta name="description" content="A loud poster-style landing page for DJ Howie. Visitors type in their party, see it on a gig poster and ask for the date.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../shared/bar.css">
+</head>
+<body>
+<div class="preview-bar"><span>Design idea: On the Bill</span><a href="/dj-howie">Back to the survey</a></div>
+<header class="nav"><div class="container">
+  <a class="mark" href="#top" aria-label="DJ Howie, top of page">DJ Howie</a>
+  <nav aria-label="Main"><a href="#gigs">What he plays</a><a href="#book">Book Howie</a></nav>
+</div></header>
+<main id="top">
+<section class="hero container">
+  <div>
+    <h1>Put your party on the bill.</h1>
+    <p class="lead">Type it in, see the poster, then ask Howie for the date.</p>
+    <div class="maker">
+      <div><label for="mn">Party name</label><input id="mn" maxlength="32" value="Tasha turns forty"></div>
+      <div><label for="md">When</label><input id="md" maxlength="18" value="Saturday night"></div>
+      <div><label for="mp">Where</label><input id="mp" maxlength="22" value="The back yard"></div>
+    </div>
+    <div class="acts">
+      <a class="btn" href="#book" id="ask">Ask for this date</a>
+      <div class="ink" role="group" aria-label="Poster colour"><button type="button" aria-pressed="true" data-ink="">Blue ink</button><button type="button" aria-pressed="false" data-ink="bill--plum">Plum ink</button></div>
+    </div>
+  </div>
+  <div class="bill" id="bill" role="img" aria-label="Poster preview">
+    <div class="bill__facts"><span id="bd">Saturday night</span><span id="bp">The back yard</span></div>
+    <div class="bill__name" id="bn"><span>Tasha</span><span>turns</span><span>forty</span></div>
+    <div class="bill__with">With music by</div>
+    <div class="bill__dj">DJ Howie</div>
+  </div>
+</section>
+
+<section class="stack" aria-label="The music">
+  <div><div class="container"><h2>House</h2><p>Chicago’s own. Deep, soulful, loud when it counts.</p></div></div>
+  <div><div class="container"><h2>Hip-hop</h2><p>And R&amp;B. Hands up, everybody knows this one.</p></div></div>
+  <div><div class="container"><h2>Steppers</h2><p>Soul classics for the couples and the aunties.</p></div></div>
+</section>
+
+<section class="gigs container" id="gigs">
+  <h2>He plays that.</h2>
+  <dl>
+    <div><dt>Weddings.</dt><dd>First dance, last dance and the cousins in between.</dd></div>
+    <div><dt>House parties.</dt><dd>Birthdays, block parties, basements with a good floor.</dd></div>
+    <div><dt>Clubs and bars.</dt><dd>Opening, closing or all night long.</dd></div>
+    <div><dt>Work parties.</dt><dd>Clean versions. Your boss will still dance.</dd></div>
+  </dl>
+</section>
+
+<section class="book" id="book"><div class="container">
+  <div><h2>Get Howie.</h2><p class="lead">Your poster details are already in the form. Add your name and email.</p></div>
+  <form data-endpoint="" novalidate>
+    <div><label for="n">Your name</label><input id="n" name="name" autocomplete="name" required></div>
+    <div><label for="e">Email address</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+    <div><label for="pn">Party name</label><input id="pn" name="party" value="Tasha turns forty"></div>
+    <div><label for="pp">Where</label><input id="pp" name="place" value="The back yard"></div>
+    <div><label for="d">Exact date</label><input id="d" name="date" type="date" required></div>
+    <div><label for="t">Kind of party</label><select id="t" name="type"><option>House party</option><option>Wedding</option><option>Club or bar</option><option>Work party</option></select></div>
+    <div class="wide"><button class="btn" type="submit">Request the date</button><p class="help" id="h" aria-live="polite"></p></div>
+  </form>
+</div></section>
+</main>
+<footer><div class="container">
+  <strong>Chicago, clear the floor.</strong>
+  <div class="foot"><span class="fill" data-fill="contact">Phone and social links to be added</span><span>Concept page. Party names, wording and services are samples for Howie to confirm.</span></div>
+</div></footer>
+<script src="../shared/form.js"></script>
+<script>
+{
+  const $ = (id) => document.getElementById(id), box = $('bn'), bill = $('bill');
+  /* Break the name into lines, then size each line to the width of the poster. */
+  const fit = () => {
+    const words = ($('mn').value.trim() || 'Your party').split(/\s+/), lines = [];
+    words.forEach((w) => { const last = lines.at(-1); if (last && (last + ' ' + w).length <= (words.length > 4 ? 11 : 6)) lines[lines.length - 1] = last + ' ' + w; else lines.push(w); });
+    box.replaceChildren(...lines.map((t) => { const s = document.createElement('span'); s.textContent = t; return s; }));
+    const spans = [...box.children], w = box.clientWidth, h = box.clientHeight;
+    let size = spans.map((s) => { s.style.fontSize = '100px'; return Math.min(100 * w / s.offsetWidth, h * 0.6); });
+    const total = size.reduce((a, b) => a + b, 0), k = Math.min(1, h * 0.98 / (total * 0.9));
+    spans.forEach((s, i) => { s.style.fontSize = size[i] * k + 'px'; });
+  };
+  const sync = () => { $('bd').textContent = $('md').value || 'Your date'; $('bp').textContent = $('mp').value || 'Your place'; $('pn').value = $('mn').value; $('pp').value = $('mp').value; fit(); };
+  ['mn', 'md', 'mp'].forEach((id) => $(id).addEventListener('input', sync));
+  document.querySelectorAll('[data-ink]').forEach((b) => b.addEventListener('click', () => { document.querySelectorAll('[data-ink]').forEach((x) => x.setAttribute('aria-pressed', x === b)); bill.classList.toggle('bill--plum', !!b.dataset.ink); }));
+  const watch = new ResizeObserver(fit); watch.observe(bill);
+  document.fonts.ready.then(fit); sync();
+}
+</script>
+<script src="../shared/bar.js"></script>
+</body>
+</html>

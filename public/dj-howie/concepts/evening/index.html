@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DJ Howie, music for weddings and events</title>
+<meta name="description" content="An upscale landing page for DJ Howie, with the evening's music set out as a program and an enquiry form.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../shared/bar.css">
+</head>
+<body>
+<div class="preview-bar"><span>Design idea: The Program</span><a href="/dj-howie">Back to the survey</a></div>
+<header class="container nav">
+  <div><a href="#events">Occasions</a><a href="#plan">Planning</a></div>
+  <a class="mark" href="#top" aria-label="DJ Howie, top of page">DJ Howie</a>
+  <div><a href="#book">Check your date</a></div>
+</header>
+<main id="top">
+<section class="hero container">
+  <div>
+    <h1>Music for the whole evening.</h1>
+    <p class="lead">DJ Howie plays weddings, private parties and company events in Chicago.</p>
+    <a class="btn btn--primary" href="#book">Request a quote</a>
+  </div>
+  <div class="card" data-slot="hero" data-kind="product" data-alt="The evening’s program, or a photograph of Howie at a wedding">
+    <h2>The program</h2>
+    <div class="tabs" role="tablist" aria-label="Kind of event">
+      <button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true">A wedding</button>
+      <button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">A company event</button>
+    </div>
+    <ol class="courses" role="tabpanel" id="p1" aria-labelledby="t1">
+      <li><b>Arrivals</b><span>Instrumental soul while guests find their seats</span></li>
+      <li><b>Cocktails</b><span>Easy R&amp;B, low enough to talk over</span></li>
+      <li><b>Dinner</b><span>Classics from both families’ record shelves</span></li>
+      <li><b>First dance</b><span>Your song, cued and faded the way you want</span></li>
+      <li><b>The floor</b><span>Steppers, then hip-hop, then Chicago house</span></li>
+    </ol>
+    <ol class="courses" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+      <li><b>Doors</b><span>Warm, wordless house as badges go on</span></li>
+      <li><b>Reception</b><span>Soulful and mid-tempo, under the conversation</span></li>
+      <li><b>Remarks</b><span>Music down, a clean cue for each speaker</span></li>
+      <li><b>Awards</b><span>A short walk-up song for every name</span></li>
+      <li><b>After</b><span>Clean edits, familiar hooks, a real dance floor</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="say"><div class="container"><p>Dinner should sound like dinner. The dance floor comes later.</p></div></section>
+
+<section class="events container" id="events">
+  <h2>Three occasions, one DJ.</h2>
+  <ul>
+    <li><h3>Weddings</h3><p>From the first arrival to the last song.</p></li>
+    <li><h3>Private parties</h3><p>Every generation gets its record.</p></li>
+    <li><h3>Company events</h3><p>Clean edits, kept to your running order.</p></li>
+  </ul>
+</section>
+
+<section class="plan" id="plan"><div class="container">
+  <h2>Settled before the day.</h2>
+  <dl>
+    <div><dt>Songs that matter</dt><dd>First dance, parent dances and the last song.</dd></div>
+    <div><dt>Songs to skip</dt><dd>A do-not-play list, kept without question.</dd></div>
+    <div><dt>Names and timings</dt><dd>Who speaks when, and how to say each name.</dd></div>
+    <div><dt>The room</dt><dd>Power, load-in and sound limits.</dd></div>
+  </dl>
+</div></section>
+
+<section class="book" id="book"><div class="container">
+  <div><h2>Ask about your date.</h2><p class="lead">Share what you know. The rest can wait for a call.</p></div>
+  <form data-endpoint="" novalidate>
+    <div><label for="n">Your name</label><input id="n" name="name" autocomplete="name" required></div>
+    <div><label for="e">Email address</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+    <div><label for="t">Occasion</label><select id="t" name="type"><option>Wedding</option><option>Private party</option><option>Company event</option></select></div>
+    <div><label for="d">Event date</label><input id="d" name="date" type="date" required></div>
+    <div><label for="s">One song you must hear</label><input id="s" name="must_play"></div>
+    <div><label for="x">One song to never play</label><input id="x" name="never_play"></div>
+    <div class="wide"><button class="btn" type="submit">Request a quote</button><p class="help" id="h" aria-live="polite"></p></div>
+  </form>
+</div></section>
+</main>
+<footer><div class="container">
+  <p class="sign">See you on the dance floor.</p>
+  <div class="foot"><span>Chicago, Illinois</span><span class="fill" data-fill="phone">Phone and email to be added</span><span>Concept page. Wording and services are samples for Howie to confirm.</span></div>
+</div></footer>
+<script src="../shared/form.js"></script>
+<script>
+{
+  const tabs = [...document.querySelectorAll('[role=tab]')];
+  const pick = (t) => { tabs.forEach((x) => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')).hidden = !on; }); t.focus(); };
+  tabs.forEach((t, i) => { t.addEventListener('click', () => pick(t)); t.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') pick(tabs[1 - i]); }); });
+}
+</script>
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+<script src="../shared/bar.js"></script>
+</body>
+</html>

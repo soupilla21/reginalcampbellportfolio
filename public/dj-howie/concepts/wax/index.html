@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DJ Howie, soul, steppers and house</title>
+<meta name="description" content="A warm vinyl-era landing page for DJ Howie with a record that plays and flips, a track list of services and a request form.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../shared/bar.css">
+</head>
+<body>
+<div class="preview-bar"><span>Design idea: Side A, Side B</span><a href="/dj-howie">Back to the survey</a></div>
+<header class="container nav">
+  <a class="mark" href="#top" aria-label="DJ Howie, top of page">DJ Howie</a>
+  <nav aria-label="Main"><a href="#tracks">Side A and B</a><a href="#crate">The crate</a><a href="#notes">Liner notes</a></nav>
+  <div><a href="#book">Request line</a></div>
+</header>
+<main id="top">
+<section class="hero"><div class="container">
+  <div>
+    <h1>Records your people know.</h1>
+    <p class="lead">Soul, steppers, hip-hop and Chicago house for parties, weddings and late rooms.</p>
+    <div class="acts"><a class="btn" href="#book">Book the party</a><a class="btn btn--plain" href="#tracks">Read the track list</a></div>
+  </div>
+  <div class="deck" id="deck">
+    <div class="disc" data-slot="hero" data-kind="product" data-alt="Howie at the turntables"><div class="label"><b id="side">Side A</b><span id="what">Steppers and soul for the party</span></div></div>
+    <div class="deck__ctl"><button type="button" id="needle">Drop the needle</button><button type="button" id="flip">Flip it</button></div>
+  </div>
+</div></section>
+
+<section class="tracks container" id="tracks">
+  <h2>Two sides to every party.</h2>
+  <div class="sleeve">
+    <div><h3>Side A</h3><ol>
+      <li><b>The wedding</b><span>First dance to full floor.</span></li>
+      <li><b>The milestone</b><span>Birthdays, year by year.</span></li>
+      <li><b>The reunion</b><span>Three generations, one dance floor.</span></li>
+    </ol></div>
+    <div><h3>Side B</h3><ol>
+      <li><b>The lounge</b><span>Deep and soulful, drinks in hand.</span></li>
+      <li><b>The club</b><span>Chicago house until the lights come up.</span></li>
+      <li><b>The office party</b><span>Clean edits, familiar songs.</span></li>
+    </ol></div>
+  </div>
+</section>
+
+<section class="crate" id="crate">
+  <div class="container"><h2>What’s in the crate.</h2></div>
+  <ul class="rail" tabindex="0" aria-label="Styles Howie plays">
+    <li><div class="cover c1"><i></i><b>Chicago house</b></div><p>From the city that built it.</p></li>
+    <li><div class="cover c2"><i></i><b>Steppers</b></div><p>Smooth, steady and made for two.</p></li>
+    <li><div class="cover c3"><i></i><i></i><b>Hip-hop</b></div><p>Choruses the room can shout.</p></li>
+    <li><div class="cover c4"><i></i><i></i><b>R&amp;B</b></div><p>Slow songs, quick songs, sing-alongs.</p></li>
+    <li><div class="cover c5"><i></i><b>Soul classics</b></div><p>Your parents danced to these.</p></li>
+  </ul>
+</section>
+
+<section class="notes" id="notes"><div class="container">
+  <h2>Every family has a song that clears the chairs.</h2>
+  <p><span class="fill" data-fill="story">Howie’s own story goes here: where he started, and the first record he bought.</span></p>
+</div></section>
+
+<section class="book" id="book"><div class="container">
+  <div><h2>You’re on the request line.</h2><p class="lead">Tell Howie the date, the place and the song that has to play.</p></div>
+  <form data-endpoint="" novalidate>
+    <div><label for="n">Your name</label><input id="n" name="name" autocomplete="name" required></div>
+    <div><label for="e">Email address</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+    <div><label for="d">Party date</label><input id="d" name="date" type="date" required></div>
+    <div><label for="p">Where it is</label><input id="p" name="place"></div>
+    <div><label for="t">Kind of party</label><select id="t" name="type"><option>Wedding</option><option>Birthday or anniversary</option><option>Reunion</option><option>Lounge or club</option><option>Office party</option></select></div>
+    <div><label for="s">The song that has to play</label><input id="s" name="song"></div>
+    <div class="wide"><button class="btn" type="submit">Send the request</button><p class="help" id="h" aria-live="polite"></p></div>
+  </form>
+</div></section>
+</main>
+<footer><div class="container"><b>DJ Howie</b><p>Playing in and around Chicago, Illinois. This is a concept page: the wording and services are samples for Howie to confirm. The needle plays a demo groove made in your browser, not one of his mixes.</p></div></footer>
+<script src="../shared/groove.js"></script>
+<script src="../shared/form.js"></script>
+<script>
+{
+  const $ = (id) => document.getElementById(id), deck = $('deck');
+  const sides = [['Side A', 'Steppers and soul for the party', 'steppers'], ['Side B', 'Chicago house for the late room', 'house']];
+  let s = 0;
+  const show = () => { deck.classList.toggle('is-playing', Groove.playing); $('needle').textContent = Groove.playing ? 'Lift the needle' : 'Drop the needle'; };
+  Groove.load(sides[0][2]);
+  $('needle').addEventListener('click', async () => { if (Groove.playing) Groove.stop(); else await Groove.start(); show(); });
+  $('flip').addEventListener('click', () => { s = 1 - s; $('side').textContent = sides[s][0]; $('what').textContent = sides[s][1]; deck.classList.toggle('side-b', s === 1); Groove.load(sides[s][2]); });
+  document.addEventListener('groove-stop', show);
+}
+</script>
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+<script src="../shared/bar.js"></script>
+</body>
+</html>

@@ -63,6 +63,15 @@
       ]
     },
     {
+      "source": "/dj-howie/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        }
+      ]
+    },
+    {
       "source": "/delivery-lead(.*)",
       "headers": [
         {

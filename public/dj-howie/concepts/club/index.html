@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DJ Howie, Chicago house after dark</title>
+<meta name="description" content="A late-night landing page for DJ Howie with a playable drum machine and a booking form.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../shared/bar.css">
+</head>
+<body>
+<div class="preview-bar"><span>Design idea: The Drum Machine</span><a href="/dj-howie">Back to the survey</a></div>
+<header class="container nav">
+  <a class="mark" href="#top" aria-label="DJ Howie, top of page">DJ Howie</a>
+  <nav aria-label="Main"><a href="#sounds">Sounds</a><a href="#rooms">Rooms</a><a class="btn" href="#book">Book Howie</a></nav>
+</header>
+<main id="top">
+<section class="hero container">
+  <div class="hero__top">
+    <h1>Chicago house, played late.</h1>
+    <div>
+      <p class="lead">House, hip-hop and steppers for clubs, bars and private floors.</p>
+      <div class="acts"><a class="btn btn--primary" href="#book">Request a date</a></div>
+    </div>
+  </div>
+  <div class="machine" id="machine">
+    <div class="machine__bar">
+      <div class="seg" role="group" aria-label="Choose a groove">
+        <button type="button" data-set="house" aria-pressed="true">House</button>
+        <button type="button" data-set="hiphop" aria-pressed="false">Hip-hop and R&amp;B</button>
+        <button type="button" data-set="steppers" aria-pressed="false">Steppers</button>
+      </div>
+      <div class="tempo"><span id="bpm">122 BPM</span><button class="btn" type="button" id="play">Play</button></div>
+    </div>
+    <div class="pads" id="pads"></div>
+    <p class="machine__note">Tap any pad to change the beat. A demo groove made in your browser, not one of Howie’s mixes.</p>
+  </div>
+</section>
+
+<section class="sounds container" id="sounds">
+  <h2>Three sounds, one night.</h2>
+  <ul>
+    <li><h3>Chicago house</h3><p>Deep and soulful early, drums up front once the floor fills.</p><button class="btn" type="button" data-hear="house">Hear the groove</button></li>
+    <li><h3>Hip-hop and R&amp;B</h3><p>The records everyone in the room can finish the words to.</p><button class="btn" type="button" data-hear="hiphop">Hear the groove</button></li>
+    <li><h3>Steppers and soul</h3><p>Smooth, mid-tempo and made for couples who know the count.</p><button class="btn" type="button" data-hear="steppers">Hear the groove</button></li>
+  </ul>
+</section>
+
+<section class="rooms container" id="rooms">
+  <h2>Bring him to your room.</h2>
+  <div class="rooms__grid">
+    <article><h3>Clubs, bars and lounges</h3><p>An opening set, a closing set or the whole night, shaped around your crowd and your hours.</p></article>
+    <article><h3>Private parties</h3><p>Birthdays, reunions and weddings that want a proper dance floor.</p></article>
+    <article><h3>Company nights</h3><p>Launches and holiday parties, background first and dancing after.</p></article>
+  </div>
+</section>
+
+<section class="next" aria-label="Mixes and dates"><div class="container">
+  <div><h2>Latest mix</h2><p><span class="fill" data-fill="mix">Howie’s mix player goes here</span></p></div>
+  <div><h2>Next date</h2><p><span class="fill" data-fill="date">Venue and night to be added</span></p></div>
+</div></section>
+
+<section class="book" id="book"><div class="container">
+  <div><h2>Tell Howie about the night.</h2><p class="lead">The date, the room and the crowd are enough to start.</p></div>
+  <form data-endpoint="" novalidate>
+    <div><label for="n">Your name</label><input id="n" name="name" autocomplete="name" required></div>
+    <div><label for="e">Email address</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+    <div><label for="d">Date of the night</label><input id="d" name="date" type="date" required></div>
+    <div><label for="t">Kind of night</label><select id="t" name="type"><option>Club, bar or lounge</option><option>Private party</option><option>Wedding</option><option>Company event</option></select></div>
+    <div class="wide"><label for="m">The room and the crowd</label><textarea id="m" name="message"></textarea></div>
+    <div class="wide"><button class="btn btn--primary" type="submit">Request this date</button><p class="help" id="h" aria-live="polite"></p></div>
+  </form>
+</div></section>
+</main>
+<footer><div class="container">
+  <div class="mast" aria-hidden="true">DJ Howie</div>
+  <div class="foot"><span>Chicago, Illinois</span><span>Concept page. Wording and services are samples for Howie to confirm.</span></div>
+</div></footer>
+<script src="../shared/groove.js"></script>
+<script src="../shared/form.js"></script>
+<script>
+{
+  const pads = document.getElementById('pads'), playBtn = document.getElementById('play'), bpm = document.getElementById('bpm');
+  const names = { kick: 'Kick', clap: 'Clap', hat: 'Hat', bass: 'Bass', keys: 'Keys' };
+  const draw = () => {
+    pads.innerHTML = Groove.rows.map((r) => `<div><span>${names[r]}</span>${Groove.grid[r].map((on, i) => `<button class="pad" type="button" data-r="${r}" data-i="${i}" aria-pressed="${on}" aria-label="${names[r]}, step ${i + 1}"></button>`).join('')}</div>`).join('');
+    bpm.textContent = Groove.sets[Groove.name].bpm + ' BPM';
+    document.querySelectorAll('[data-set]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.set === Groove.name));
+  };
+  const label = () => { playBtn.textContent = Groove.playing ? 'Stop' : 'Play'; };
+  Groove.onStep = (i) => pads.querySelectorAll('.pad').forEach((p) => p.classList.toggle('is-now', +p.dataset.i === i));
+  pads.addEventListener('click', (e) => { const p = e.target.closest('.pad'); if (!p) return; const row = Groove.grid[p.dataset.r]; row[p.dataset.i] = !row[p.dataset.i]; p.setAttribute('aria-pressed', row[p.dataset.i]); });
+  playBtn.addEventListener('click', async () => { if (Groove.playing) Groove.stop(); else await Groove.start(); label(); });
+  document.querySelectorAll('[data-set]').forEach((b) => b.addEventListener('click', () => { Groove.load(b.dataset.set); draw(); }));
+  document.querySelectorAll('[data-hear]').forEach((b) => b.addEventListener('click', async () => { Groove.load(b.dataset.hear); draw(); await Groove.start(); label(); document.getElementById('machine').scrollIntoView({ block: 'center' }); }));
+  document.addEventListener('groove-stop', label);
+  draw();
+}
+</script>
+<script src="../shared/bar.js"></script>
+</body>
+</html>
