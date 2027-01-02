@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>DJ Howie website, draft 1</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a class="mark" href="#top" aria-label="DJ Howie, top of page">DJ Howie</a>
+<nav aria-label="Main"><a href="#mixes">Mixes</a><a href="#dates">Dates</a><a href="#gallery">Gallery</a><a href="#book">Book Howie</a></nav></header>
+<main id="top">
+<section class="hero"><img src="../assets/hero.jpg" alt="A DJ seen from behind, facing a crowd with raised hands" width="1770" height="1302">
+<div><h1>DJ Howie</h1><p>Open format sets, chosen for your event and your crowd.</p>
+<p class="acts"><button class="btn" type="button" data-play="house">Play a mix</button><a class="btn line" href="#book">Book Howie</a></p></div></section>
+
+<section class="mixes wrap" id="mixes"><img src="../assets/vinyl.jpg" alt="A record playing on a turntable" width="1180" height="868" loading="lazy">
+<div><h2>Hear the range</h2><p>Three demo grooves hold the place of Howie’s own mixes.</p>
+<ul class="tracks">
+<li><button type="button" data-play="house" aria-label="Play house">Play</button><div><h3>House, disco and funk</h3><p>Chicago house, deep and soulful</p></div></li>
+<li><button type="button" data-play="hiphop" aria-label="Play hip-hop">Play</button><div><h3>Hip-hop and R&amp;B</h3><p>Old-school first</p></div></li>
+<li><button type="button" data-play="steppers" aria-label="Play steppers">Play</button><div><h3>Steppers, soul and jazz</h3><p>Smooth, with gospel in the mix</p></div></li>
+</ul><p class="note">Each finished mix gets its own player and download button here.</p></div></section>
+
+<section class="book-types"><div class="wrap"><h2>A listening experience made for your event</h2>
+<div class="packs">
+<article><h3>Clubs and lounges</h3><p>A set shaped around the room and the hour.</p><ul><li>DJ setup</li><li>Backup gear</li></ul><a href="#book" data-type="Club or lounge">Ask about a club night</a></article>
+<article><h3>Birthdays and private parties</h3><p>Songs picked for the guests on your list.</p><ul><li>DJ setup</li><li>Speakers</li><li>Wireless microphone</li><li>Backup gear</li></ul><a href="#book" data-type="Birthday or private party">Ask about a party</a></article>
+<article><h3>Corporate events</h3><p>Polished sound for the speeches and the dance floor.</p><ul><li>DJ setup</li><li>Speakers</li><li>Wireless microphones</li><li>Backup gear</li></ul><a href="#book" data-type="Corporate event">Ask about a company event</a></article>
+</div><p class="note">Sample packages, built from the equipment Howie listed. He confirms what each one includes.</p></div></section>
+
+<section class="dates wrap" id="dates"><div><h2>Catch him live</h2><p>Come hear a set in person, or watch from home.</p></div>
+<ul><li><b>Sat</b><div><h3>Club night</h3><p>Venue, Chicago</p></div><span>Sample date</span></li>
+<li><b>Sun</b><div><h3>Day party</h3><p>Venue, Chicago</p></div><span>Sample date</span></li>
+<li><b>Live</b><div><h3>Next live stream</h3><p>Watch link appears when he is on</p></div><span>Sample stream</span></li></ul></section>
+
+<section class="gallery" id="gallery"><div class="wrap"><h2>From behind the decks</h2>
+<div class="shots"><figure><img src="../assets/hero.jpg" alt="Stand-in photo of a DJ and a crowd" width="1770" height="1302" loading="lazy"><figcaption>Stand-in photo, until Howie sends a wide shot</figcaption></figure>
+<figure><div class="slot">Howie’s performance photo</div><figcaption>Hands on the mixer</figcaption></figure>
+<figure><div class="slot">Howie’s video clip</div><figcaption>A minute from a full floor</figcaption></figure></div>
+<div class="review"><h3>What clients say</h3><p>Two or three real reviews go here, each with the person’s name and event.</p></div></div></section>
+
+<section class="book" id="book"><img src="../assets/lounge.jpg" alt="" width="1180" height="868" loading="lazy">
+<div class="wrap"><div><h2>Tell Howie about your event</h2><p>Send the date and the kind of event. He will reply about the music.</p></div>
+<form data-endpoint="" novalidate>
+<label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required>
+<label for="f-email">Email address</label><input id="f-email" name="email" type="email" autocomplete="email" required>
+<div class="two"><div><label for="f-date">Event date</label><input id="f-date" name="date" type="date" required></div>
+<div><label for="f-type">Event type</label><select id="f-type" name="type"><option>Birthday or private party</option><option>Corporate event</option><option>Club or lounge</option><option>Festival</option><option>Something else</option></select></div></div>
+<label for="f-msg">Anything else (optional)</label><textarea id="f-msg" name="message" rows="3"></textarea>
+<button class="btn" type="submit">Ask about my date</button><p id="f-help" aria-live="polite"></p></form></div></section>
+</main>
+<footer class="wrap"><span class="mark">DJ Howie</span><p>Chicago, Illinois</p></footer>
+<div class="bar" hidden><button type="button" class="btn" id="stop">Stop</button><p><b id="now"></b><br>Demo groove, not Howie’s mix</p><a href="#book">Book Howie</a></div>
+<script src="../assets/groove.js"></script><script src="form.js"></script>
+<script>{
+const $$=s=>[...document.querySelectorAll(s)],bar=document.querySelector('.bar'),now=document.getElementById('now');
+const names={house:'House',hiphop:'Hip-hop and R&B',steppers:'Steppers'};
+const show=()=>{const on=Groove.playing;bar.hidden=!on;document.body.classList.toggle('playing',on);now.textContent=names[Groove.name];
+$$('.tracks button').forEach(b=>{const me=on&&b.dataset.play===Groove.name;b.textContent=me?'Stop':'Play';b.setAttribute('aria-label',(me?'Stop ':'Play ')+names[b.dataset.play])});
+document.querySelector('.hero button').textContent=on?'Stop the mix':'Play a mix'};
+$$('[data-play]').forEach(b=>b.addEventListener('click',async()=>{const hero=!!b.closest('.hero'),same=Groove.playing&&(hero||Groove.name===b.dataset.play);
+if(Groove.playing)Groove.stop();if(!same){Groove.load(b.dataset.play);try{await Groove.start()}catch{}}show()}));
+document.getElementById('stop').addEventListener('click',()=>{Groove.stop();show();document.querySelector('.hero button').focus({preventScroll:true})});
+document.addEventListener('groove-stop',show);
+$$('[data-type]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('f-type').value=a.dataset.type}));
+}</script>
+</body></html>
